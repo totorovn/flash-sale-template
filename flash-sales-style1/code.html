@@ -1,0 +1,467 @@
+<!DOCTYPE html>
+
+<html class="light" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Flash Sale Home - Variant 1</title>
+<!-- Google Fonts -->
+<link href="https://fonts.googleapis.com" rel="preconnect"/>
+<link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"/>
+<link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:ital,wght@0,200..800;1,200..800&amp;display=swap" rel="stylesheet"/>
+<!-- Material Symbols -->
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<!-- Tailwind CSS -->
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<!-- Theme Config -->
+<script>
+      tailwind.config = {
+        darkMode: "class",
+        theme: {
+          extend: {
+            colors: {
+              "primary": "#ed2630",
+              "background-light": "#f8f6f6",
+              "background-dark": "#221011",
+              "card-light": "#ffffff",
+              "card-dark": "#2d1b1c",
+            },
+            fontFamily: {
+              "display": ["Plus Jakarta Sans", "sans-serif"]
+            },
+            borderRadius: {"DEFAULT": "0.25rem", "lg": "0.5rem", "xl": "0.75rem", "full": "9999px"},
+          },
+        },
+      }
+    </script>
+</head>
+<body class="bg-background-light dark:bg-background-dark font-display min-h-screen flex flex-col text-slate-900 dark:text-slate-50">
+<!-- Top Navigation -->
+<header class="sticky top-0 z-50 bg-white/95 dark:bg-card-dark/95 backdrop-blur-md border-b border-gray-100 dark:border-gray-800">
+<div class="max-w-[1280px] mx-auto px-4 sm:px-6 lg:px-8">
+<div class="flex items-center justify-between h-16 gap-4">
+<!-- Logo -->
+<div class="flex items-center gap-2 flex-shrink-0">
+<div class="size-8 bg-primary rounded-lg flex items-center justify-center text-white">
+<span class="material-symbols-outlined">bolt</span>
+</div>
+<h2 class="text-xl font-extrabold tracking-tight text-slate-900 dark:text-white">FlashDeal</h2>
+</div>
+<!-- Search Bar (Hidden on mobile) -->
+<div class="hidden md:flex flex-1 max-w-lg mx-auto">
+<div class="relative w-full group">
+<div class="absolute inset-y-0 left-0 pl-3 flex items-center pointer-events-none">
+<span class="material-symbols-outlined text-gray-400 group-focus-within:text-primary">search</span>
+</div>
+<input class="block w-full pl-10 pr-3 py-2 border-none rounded-lg leading-5 bg-gray-100 dark:bg-gray-800 text-slate-900 dark:text-slate-100 placeholder-gray-500 focus:outline-none focus:ring-2 focus:ring-primary/50 sm:text-sm transition-shadow" placeholder="Search for deals..." type="text"/>
+</div>
+</div>
+<!-- Actions -->
+<div class="flex items-center gap-3">
+<button class="p-2 rounded-lg text-gray-600 dark:text-gray-300 hover:bg-gray-100 dark:hover:bg-gray-700 transition-colors">
+<span class="material-symbols-outlined">shopping_cart</span>
+</button>
+<button class="p-2 rounded-lg text-gray-600 dark:text-gray-300 hover:bg-gray-100 dark:hover:bg-gray-700 transition-colors">
+<span class="material-symbols-outlined">person</span>
+</button>
+</div>
+</div>
+</div>
+</header>
+<!-- Hero Section -->
+<div class="relative bg-white dark:bg-background-dark pb-8 pt-6">
+<div class="max-w-4xl mx-auto px-4 flex flex-col items-center text-center">
+<!-- Urgency Banner -->
+<div class="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-primary/10 border border-primary/20 mb-6 animate-pulse">
+<span class="relative flex h-2 w-2">
+<span class="animate-ping absolute inline-flex h-full w-full rounded-full bg-primary opacity-75"></span>
+<span class="relative inline-flex rounded-full h-2 w-2 bg-primary"></span>
+</span>
+<span class="text-xs font-bold text-primary uppercase tracking-wider">Ending Soon</span>
+</div>
+<!-- Heading -->
+<h1 class="text-4xl md:text-5xl font-black tracking-tight text-slate-900 dark:text-white mb-2">
+                Flash Sale Madness
+            </h1>
+<p class="text-gray-500 dark:text-gray-400 text-lg mb-8">Deals refresh every 6 hours. Don't miss out.</p>
+<!-- Countdown Timer -->
+<div class="flex gap-4 md:gap-6 justify-center w-full max-w-lg">
+<div class="flex flex-col items-center gap-2">
+<div class="flex h-20 w-20 md:h-24 md:w-24 items-center justify-center rounded-2xl bg-slate-900 dark:bg-card-dark text-white shadow-xl shadow-primary/20 border border-slate-800 dark:border-gray-700">
+<p class="text-4xl md:text-5xl font-bold tracking-tighter">02</p>
+</div>
+<p class="text-xs md:text-sm font-medium uppercase tracking-widest text-gray-500">Hours</p>
+</div>
+<div class="flex h-20 md:h-24 items-center pb-6">
+<span class="text-3xl font-bold text-gray-300">:</span>
+</div>
+<div class="flex flex-col items-center gap-2">
+<div class="flex h-20 w-20 md:h-24 md:w-24 items-center justify-center rounded-2xl bg-primary text-white shadow-xl shadow-primary/30 transform scale-105 border border-primary">
+<p class="text-4xl md:text-5xl font-bold tracking-tighter">14</p>
+</div>
+<p class="text-xs md:text-sm font-bold uppercase tracking-widest text-primary">Minutes</p>
+</div>
+<div class="flex h-20 md:h-24 items-center pb-6">
+<span class="text-3xl font-bold text-gray-300">:</span>
+</div>
+<div class="flex flex-col items-center gap-2">
+<div class="flex h-20 w-20 md:h-24 md:w-24 items-center justify-center rounded-2xl bg-slate-900 dark:bg-card-dark text-white shadow-xl shadow-primary/20 border border-slate-800 dark:border-gray-700">
+<p class="text-4xl md:text-5xl font-bold tracking-tighter">55</p>
+</div>
+<p class="text-xs md:text-sm font-medium uppercase tracking-widest text-gray-500">Seconds</p>
+</div>
+</div>
+</div>
+</div>
+<!-- Time Slot Tabs (Sticky) -->
+<div class="sticky top-16 z-40 bg-white/95 dark:bg-background-dark/95 backdrop-blur shadow-sm border-b border-gray-200 dark:border-gray-800">
+<div class="max-w-[1280px] mx-auto">
+<div class="flex overflow-x-auto no-scrollbar justify-start md:justify-center">
+<!-- Ended Tab -->
+<button class="flex-1 min-w-[140px] md:max-w-xs group relative py-4 px-6 text-center focus:outline-none">
+<div class="opacity-50 flex flex-col items-center">
+<span class="text-sm font-semibold text-slate-500 dark:text-slate-400">09:00</span>
+<span class="text-xs font-medium text-slate-400">Ended</span>
+</div>
+</button>
+<!-- Active Tab -->
+<button class="flex-1 min-w-[160px] md:max-w-xs relative py-4 px-6 text-center focus:outline-none">
+<div class="absolute bottom-0 left-0 right-0 h-1 bg-primary rounded-t-full"></div>
+<div class="flex flex-col items-center">
+<span class="text-lg font-bold text-primary">15:00</span>
+<div class="flex items-center gap-1">
+<span class="block w-1.5 h-1.5 rounded-full bg-primary animate-pulse"></span>
+<span class="text-sm font-bold text-slate-900 dark:text-white">Live Now</span>
+</div>
+</div>
+</button>
+<!-- Upcoming Tab -->
+<button class="flex-1 min-w-[140px] md:max-w-xs group relative py-4 px-6 text-center focus:outline-none hover:bg-gray-50 dark:hover:bg-gray-800/50 transition-colors">
+<div class="flex flex-col items-center">
+<span class="text-sm font-semibold text-slate-500 dark:text-slate-400 group-hover:text-slate-700 dark:group-hover:text-slate-200">21:00</span>
+<span class="text-xs font-medium text-slate-400">Coming Soon</span>
+</div>
+</button>
+</div>
+</div>
+</div>
+<!-- Main Content: Product Grid -->
+<main class="flex-grow py-12 px-4 sm:px-6 lg:px-8 bg-background-light dark:bg-background-dark">
+<div class="max-w-[1280px] mx-auto">
+<!-- Section Header -->
+<div class="flex items-center justify-between mb-8">
+<h3 class="text-2xl font-bold text-slate-900 dark:text-white flex items-center gap-2">
+<span class="material-symbols-outlined text-primary">local_fire_department</span>
+                    Hot Deals Right Now
+                </h3>
+<a class="text-sm font-semibold text-primary hover:text-red-700 transition-colors flex items-center" href="#">
+                    View All Deals <span class="material-symbols-outlined text-base">arrow_forward</span>
+</a>
+</div>
+<!-- Grid -->
+<div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-6">
+<!-- Product Card 1 -->
+<div class="group bg-white dark:bg-card-dark rounded-xl border border-gray-100 dark:border-gray-800 overflow-hidden hover:shadow-xl hover:shadow-primary/5 hover:-translate-y-1 transition-all duration-300">
+<div class="relative h-64 overflow-hidden bg-gray-100 dark:bg-gray-800">
+<span class="absolute top-3 left-3 bg-primary text-white text-xs font-bold px-2 py-1 rounded shadow-sm z-10">-40%</span>
+<img alt="Modern silver headphones on a minimalistic background" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500" data-alt="Wireless noise-canceling headphones product shot" src="https://lh3.googleusercontent.com/aida-public/AB6AXuCl_qzjhDLnUwQVz7kxbsWvR8FiKnHJWYaZHiFkvIzH9C5YMVidYHftEo-KxEGOqEPb8d40hAhoufiEYVb5FD9IbKlh-v9YQmdAI5kAEYITKeaKVLf16qic72WeDzsW9Z8zXeOxN1qN5W5V1T5Fi1DbXa7_vKkQzW1nxp_i-ynFCV-3E6d9Rh2B5eWTfVzkX6YWZLUMsSOQYi0tluKGKUQztcLNlrUQotcL2Wjqg2C_ZxzIQw4ITlAIm5QVRSI15nQ3why_c0xaVLws"/>
+<button class="absolute bottom-3 right-3 bg-white dark:bg-gray-800 text-slate-900 dark:text-white p-2 rounded-full shadow-lg opacity-0 group-hover:opacity-100 transform translate-y-2 group-hover:translate-y-0 transition-all duration-300">
+<span class="material-symbols-outlined text-xl">favorite</span>
+</button>
+</div>
+<div class="p-4 flex flex-col gap-3">
+<div>
+<h4 class="text-slate-900 dark:text-white font-bold text-lg leading-tight mb-1 truncate">UltraBass Wireless Headphones</h4>
+<div class="flex items-baseline gap-2">
+<span class="text-primary font-extrabold text-xl">$59.99</span>
+<span class="text-gray-400 text-sm line-through">$99.99</span>
+</div>
+</div>
+<div class="space-y-1.5">
+<div class="flex justify-between text-xs font-medium">
+<span class="text-gray-500 dark:text-gray-400">Available: 12</span>
+<span class="text-primary">85% Sold</span>
+</div>
+<div class="w-full bg-gray-200 dark:bg-gray-700 rounded-full h-2 overflow-hidden">
+<div class="bg-primary h-2 rounded-full" style="width: 85%"></div>
+</div>
+</div>
+<button class="w-full mt-2 bg-primary hover:bg-red-700 text-white font-bold py-2.5 rounded-lg transition-colors flex items-center justify-center gap-2">
+                            Buy Now
+                        </button>
+</div>
+</div>
+<!-- Product Card 2 -->
+<div class="group bg-white dark:bg-card-dark rounded-xl border border-gray-100 dark:border-gray-800 overflow-hidden hover:shadow-xl hover:shadow-primary/5 hover:-translate-y-1 transition-all duration-300">
+<div class="relative h-64 overflow-hidden bg-gray-100 dark:bg-gray-800">
+<span class="absolute top-3 left-3 bg-primary text-white text-xs font-bold px-2 py-1 rounded shadow-sm z-10">-25%</span>
+<img alt="White sleek smartwatch on wrist" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500" data-alt="Modern fitness smartwatch product display" src="https://lh3.googleusercontent.com/aida-public/AB6AXuBGAg0SUoiQ4mj2sP7IkW2z_VQxNthbA8_3oGHwcgHh22iWON587GRzeYxzinza5bqY071exvbIu0HwIwN-YpRkI0E0LFU_j2vZ-ThccclSIWce1eTnty_1n6jpQe3UHJ_e6muggoxCQdh6iHjWNlsvYb0TwG_iZPq9s_30Qi16fmhOf6eNhoEc09urgKVib-9SIJCwewDbMBrBb9rdaouP_AvVBOEVrLd5CjtgOpzjOA4vGeYKEe8zk6TT7Zltr1jrRZlksMTUPbtV"/>
+<button class="absolute bottom-3 right-3 bg-white dark:bg-gray-800 text-slate-900 dark:text-white p-2 rounded-full shadow-lg opacity-0 group-hover:opacity-100 transform translate-y-2 group-hover:translate-y-0 transition-all duration-300">
+<span class="material-symbols-outlined text-xl">favorite</span>
+</button>
+</div>
+<div class="p-4 flex flex-col gap-3">
+<div>
+<h4 class="text-slate-900 dark:text-white font-bold text-lg leading-tight mb-1 truncate">Apex Fit Smartwatch</h4>
+<div class="flex items-baseline gap-2">
+<span class="text-primary font-extrabold text-xl">$149.00</span>
+<span class="text-gray-400 text-sm line-through">$199.00</span>
+</div>
+</div>
+<div class="space-y-1.5">
+<div class="flex justify-between text-xs font-medium">
+<span class="text-gray-500 dark:text-gray-400">Available: 45</span>
+<span class="text-primary">60% Sold</span>
+</div>
+<div class="w-full bg-gray-200 dark:bg-gray-700 rounded-full h-2 overflow-hidden">
+<div class="bg-primary h-2 rounded-full" style="width: 60%"></div>
+</div>
+</div>
+<button class="w-full mt-2 bg-primary hover:bg-red-700 text-white font-bold py-2.5 rounded-lg transition-colors flex items-center justify-center gap-2">
+                            Buy Now
+                        </button>
+</div>
+</div>
+<!-- Product Card 3 -->
+<div class="group bg-white dark:bg-card-dark rounded-xl border border-gray-100 dark:border-gray-800 overflow-hidden hover:shadow-xl hover:shadow-primary/5 hover:-translate-y-1 transition-all duration-300">
+<div class="relative h-64 overflow-hidden bg-gray-100 dark:bg-gray-800">
+<span class="absolute top-3 left-3 bg-primary text-white text-xs font-bold px-2 py-1 rounded shadow-sm z-10">-50%</span>
+<img alt="Bright red running shoe floating" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500" data-alt="Performance running shoes red colorway" src="https://lh3.googleusercontent.com/aida-public/AB6AXuAj5B9Z_01oIxBKDXTZW1zd49bsmq6GZ9YuHp6K8_MSXbHWvizMIxM8p3bxALY7IEsZoXac7u_a2-l_nTc3enLUUcROAykKG_vTAt03FYpw_a7E4jLVNH-JjEPMkvI4lIJ4yxNYr0XrnVETjJdugqwiunl9Fzp28BzsDzhDDDTdYNPi4JVwQVfKKGKWZEFF_ddvd7oLVRL_23sPRT0NpYSXF_NNE0qg9YsXfwpi5rEvwT1sFuNY5KihBz6fZafXFI3NyhgnLfkHAXjx"/>
+<button class="absolute bottom-3 right-3 bg-white dark:bg-gray-800 text-slate-900 dark:text-white p-2 rounded-full shadow-lg opacity-0 group-hover:opacity-100 transform translate-y-2 group-hover:translate-y-0 transition-all duration-300">
+<span class="material-symbols-outlined text-xl">favorite</span>
+</button>
+</div>
+<div class="p-4 flex flex-col gap-3">
+<div>
+<h4 class="text-slate-900 dark:text-white font-bold text-lg leading-tight mb-1 truncate">Velocity Runner Pro</h4>
+<div class="flex items-baseline gap-2">
+<span class="text-primary font-extrabold text-xl">$89.50</span>
+<span class="text-gray-400 text-sm line-through">$179.00</span>
+</div>
+</div>
+<div class="space-y-1.5">
+<div class="flex justify-between text-xs font-medium">
+<span class="text-primary font-bold">Almost Gone!</span>
+<span class="text-primary">95% Sold</span>
+</div>
+<div class="w-full bg-gray-200 dark:bg-gray-700 rounded-full h-2 overflow-hidden">
+<div class="bg-primary h-2 rounded-full" style="width: 95%"></div>
+</div>
+</div>
+<button class="w-full mt-2 bg-primary hover:bg-red-700 text-white font-bold py-2.5 rounded-lg transition-colors flex items-center justify-center gap-2">
+                            Buy Now
+                        </button>
+</div>
+</div>
+<!-- Product Card 4 -->
+<div class="group bg-white dark:bg-card-dark rounded-xl border border-gray-100 dark:border-gray-800 overflow-hidden hover:shadow-xl hover:shadow-primary/5 hover:-translate-y-1 transition-all duration-300">
+<div class="relative h-64 overflow-hidden bg-gray-100 dark:bg-gray-800">
+<span class="absolute top-3 left-3 bg-primary text-white text-xs font-bold px-2 py-1 rounded shadow-sm z-10">-30%</span>
+<img alt="Smart watch on a wrist with a blurred background" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500" data-alt="Modern smartwatch on wrist close up" src="https://lh3.googleusercontent.com/aida-public/AB6AXuDF7n7XguZ-MINrH5EtO7zd9wswDCESF-8xpdgpMkKFCFZDRLqWvWDjo0Qet5XtZO5dpYRkSkEcJHFSLuaDINvx0v_HargGDhqXWe94uLedr2KI9J_dVb66MT_FJnxZ4wIE58KNED0hnFnM2WS-DVLNvVZc1rzP3Xtbw9I4P0PNkekfAwjNbJhYFuES4zqF58HHencdvARiGDqIDh7SFonjiY5F9U08AG_EQgklH_eX1jOt8w2PtHvYauY12Q3SVIqFZzKBANGEs6WJ"/>
+<button class="absolute bottom-3 right-3 bg-white dark:bg-gray-800 text-slate-900 dark:text-white p-2 rounded-full shadow-lg opacity-0 group-hover:opacity-100 transform translate-y-2 group-hover:translate-y-0 transition-all duration-300">
+<span class="material-symbols-outlined text-xl">favorite</span>
+</button>
+</div>
+<div class="p-4 flex flex-col gap-3">
+<div>
+<h4 class="text-slate-900 dark:text-white font-bold text-lg leading-tight mb-1 truncate">Series 5 Aluminum</h4>
+<div class="flex items-baseline gap-2">
+<span class="text-primary font-extrabold text-xl">$279.00</span>
+<span class="text-gray-400 text-sm line-through">$399.00</span>
+</div>
+</div>
+<div class="space-y-1.5">
+<div class="flex justify-between text-xs font-medium">
+<span class="text-gray-500 dark:text-gray-400">Available: 88</span>
+<span class="text-primary">30% Sold</span>
+</div>
+<div class="w-full bg-gray-200 dark:bg-gray-700 rounded-full h-2 overflow-hidden">
+<div class="bg-primary h-2 rounded-full" style="width: 30%"></div>
+</div>
+</div>
+<button class="w-full mt-2 bg-primary hover:bg-red-700 text-white font-bold py-2.5 rounded-lg transition-colors flex items-center justify-center gap-2">
+                            Buy Now
+                        </button>
+</div>
+</div>
+<!-- Product Card 5 -->
+<div class="group bg-white dark:bg-card-dark rounded-xl border border-gray-100 dark:border-gray-800 overflow-hidden hover:shadow-xl hover:shadow-primary/5 hover:-translate-y-1 transition-all duration-300">
+<div class="relative h-64 overflow-hidden bg-gray-100 dark:bg-gray-800">
+<span class="absolute top-3 left-3 bg-primary text-white text-xs font-bold px-2 py-1 rounded shadow-sm z-10">-15%</span>
+<img alt="Polaroid camera on a table" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500" data-alt="Retro instant camera product shot" src="https://lh3.googleusercontent.com/aida-public/AB6AXuBU7BPckp1dZveqJIcHZ4Twy7ySoKXaTRbBrN7CRLIT9v1geltFEX1SPjaXdI6kQIc9SowZwoOVU4hNI_5NAnTkhS2SLXOdTungEO4YtCTDtf-zsT2AeTZup_k62j4OJFqBlq8IiIa81M-amPFc9gsuffEsLoi1azG8py-33CavnDlpZMcl0JVEkBfx1h0ezWXjFkPNMS40PjGtzPuYpPYsIjREQMu2wCCUCeOVSf0jZxtRJueODzgIgnjYj2l4OehGrHQDkz5kp-hS"/>
+<button class="absolute bottom-3 right-3 bg-white dark:bg-gray-800 text-slate-900 dark:text-white p-2 rounded-full shadow-lg opacity-0 group-hover:opacity-100 transform translate-y-2 group-hover:translate-y-0 transition-all duration-300">
+<span class="material-symbols-outlined text-xl">favorite</span>
+</button>
+</div>
+<div class="p-4 flex flex-col gap-3">
+<div>
+<h4 class="text-slate-900 dark:text-white font-bold text-lg leading-tight mb-1 truncate">InstaSnap Classic</h4>
+<div class="flex items-baseline gap-2">
+<span class="text-primary font-extrabold text-xl">$85.00</span>
+<span class="text-gray-400 text-sm line-through">$100.00</span>
+</div>
+</div>
+<div class="space-y-1.5">
+<div class="flex justify-between text-xs font-medium">
+<span class="text-gray-500 dark:text-gray-400">Available: 20</span>
+<span class="text-primary">75% Sold</span>
+</div>
+<div class="w-full bg-gray-200 dark:bg-gray-700 rounded-full h-2 overflow-hidden">
+<div class="bg-primary h-2 rounded-full" style="width: 75%"></div>
+</div>
+</div>
+<button class="w-full mt-2 bg-primary hover:bg-red-700 text-white font-bold py-2.5 rounded-lg transition-colors flex items-center justify-center gap-2">
+                            Buy Now
+                        </button>
+</div>
+</div>
+<!-- Product Card 6 -->
+<div class="group bg-white dark:bg-card-dark rounded-xl border border-gray-100 dark:border-gray-800 overflow-hidden hover:shadow-xl hover:shadow-primary/5 hover:-translate-y-1 transition-all duration-300">
+<div class="relative h-64 overflow-hidden bg-gray-100 dark:bg-gray-800">
+<span class="absolute top-3 left-3 bg-primary text-white text-xs font-bold px-2 py-1 rounded shadow-sm z-10">-60%</span>
+<img alt="Glass perfume bottle on dark background" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500" data-alt="Luxury perfume bottle elegant shot" src="https://lh3.googleusercontent.com/aida-public/AB6AXuBGnhUajUVomBXr4kVYmzRa0g0j2IjXFaeBAYYo4NU9mgjzlGDVKxxMEWzzc7vBEqLZPcCiejSJG1TcOgukZkt_TiwBsrUoB0BriukiCcXiKtNYGvH3vejpI8Ds02v6tQX_GnJWY1LAtSAvshlu32vT60D-EpuZn_QZwYSea7Y16ps09O_z_MPD-HwU2lcORkW9dEexd_K4z8adgyo5LwDdwAhSOhxcL7x6_hDblriDijvq3AtOErz7T1P0bnQ4gmULdpUErR3Z9eid"/>
+<button class="absolute bottom-3 right-3 bg-white dark:bg-gray-800 text-slate-900 dark:text-white p-2 rounded-full shadow-lg opacity-0 group-hover:opacity-100 transform translate-y-2 group-hover:translate-y-0 transition-all duration-300">
+<span class="material-symbols-outlined text-xl">favorite</span>
+</button>
+</div>
+<div class="p-4 flex flex-col gap-3">
+<div>
+<h4 class="text-slate-900 dark:text-white font-bold text-lg leading-tight mb-1 truncate">Noir Essence Perfume</h4>
+<div class="flex items-baseline gap-2">
+<span class="text-primary font-extrabold text-xl">$32.00</span>
+<span class="text-gray-400 text-sm line-through">$80.00</span>
+</div>
+</div>
+<div class="space-y-1.5">
+<div class="flex justify-between text-xs font-medium">
+<span class="text-primary font-bold">Sold Out Soon!</span>
+<span class="text-primary">98% Sold</span>
+</div>
+<div class="w-full bg-gray-200 dark:bg-gray-700 rounded-full h-2 overflow-hidden">
+<div class="bg-primary h-2 rounded-full" style="width: 98%"></div>
+</div>
+</div>
+<button class="w-full mt-2 bg-primary hover:bg-red-700 text-white font-bold py-2.5 rounded-lg transition-colors flex items-center justify-center gap-2">
+                            Buy Now
+                        </button>
+</div>
+</div>
+<!-- Product Card 7 -->
+<div class="group bg-white dark:bg-card-dark rounded-xl border border-gray-100 dark:border-gray-800 overflow-hidden hover:shadow-xl hover:shadow-primary/5 hover:-translate-y-1 transition-all duration-300">
+<div class="relative h-64 overflow-hidden bg-gray-100 dark:bg-gray-800">
+<span class="absolute top-3 left-3 bg-primary text-white text-xs font-bold px-2 py-1 rounded shadow-sm z-10">-20%</span>
+<img alt="Black backpack on a light background" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500" data-alt="Urban commuter backpack product image" src="https://lh3.googleusercontent.com/aida-public/AB6AXuCzRud4AbcGQFPoCV5NK_019gII_MB2i6QgFvMP-TLhHl7_Dd0P3NNySA8TBXGEFw7f37blYuVWTDD6LLg91cypSCIZOUEdf5V0Dtd2E0bVHVJrv8qgJXyu7sspqAXtCfLqQi8naOh6nJ1IR4EUIzFlYqSggpAhvCRjtPvH7dlh4osB3wrOIRneRVL10tdRnW0qIepyaneOu27NDdCxOqLxG1dDYMsphtzQwOK9zXs_T_VD8W3qBsVD8LAQAXp-qLRpuiP-r7ydUVGS"/>
+<button class="absolute bottom-3 right-3 bg-white dark:bg-gray-800 text-slate-900 dark:text-white p-2 rounded-full shadow-lg opacity-0 group-hover:opacity-100 transform translate-y-2 group-hover:translate-y-0 transition-all duration-300">
+<span class="material-symbols-outlined text-xl">favorite</span>
+</button>
+</div>
+<div class="p-4 flex flex-col gap-3">
+<div>
+<h4 class="text-slate-900 dark:text-white font-bold text-lg leading-tight mb-1 truncate">Urban Commuter Pack</h4>
+<div class="flex items-baseline gap-2">
+<span class="text-primary font-extrabold text-xl">$64.00</span>
+<span class="text-gray-400 text-sm line-through">$80.00</span>
+</div>
+</div>
+<div class="space-y-1.5">
+<div class="flex justify-between text-xs font-medium">
+<span class="text-gray-500 dark:text-gray-400">Available: 150</span>
+<span class="text-primary">15% Sold</span>
+</div>
+<div class="w-full bg-gray-200 dark:bg-gray-700 rounded-full h-2 overflow-hidden">
+<div class="bg-primary h-2 rounded-full" style="width: 15%"></div>
+</div>
+</div>
+<button class="w-full mt-2 bg-primary hover:bg-red-700 text-white font-bold py-2.5 rounded-lg transition-colors flex items-center justify-center gap-2">
+                            Buy Now
+                        </button>
+</div>
+</div>
+<!-- Product Card 8 -->
+<div class="group bg-white dark:bg-card-dark rounded-xl border border-gray-100 dark:border-gray-800 overflow-hidden hover:shadow-xl hover:shadow-primary/5 hover:-translate-y-1 transition-all duration-300">
+<div class="relative h-64 overflow-hidden bg-gray-100 dark:bg-gray-800">
+<span class="absolute top-3 left-3 bg-primary text-white text-xs font-bold px-2 py-1 rounded shadow-sm z-10">-45%</span>
+<img alt="Gourmet coffee beans in a bag" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500" data-alt="Premium coffee bean package product" src="https://lh3.googleusercontent.com/aida-public/AB6AXuD12BVvjxAK8FVoMHfnabZ4Rs030sTmnNwY6-CW6qIBz0ecD-AzCsKjUUq95fkvPUmJoa3SfdMg_qMt_J3eYiFzRMXCWhjWT4MTTsDUrKenMvziNuLciZbrbyB6PVXqUsanjvMFiy9ta9gcxqyV7TH7hcu3m02RXFaic2PNfgjTVSSnjq-UzlH23wuAgu_qEpxVTBH0Kphbf1e6JPegK8Q8Rd3Acf3f_H5daIPdUOLMy0YD5u-go2LhvdAl4wwxGSOmni7HGZQK0p9A"/>
+<button class="absolute bottom-3 right-3 bg-white dark:bg-gray-800 text-slate-900 dark:text-white p-2 rounded-full shadow-lg opacity-0 group-hover:opacity-100 transform translate-y-2 group-hover:translate-y-0 transition-all duration-300">
+<span class="material-symbols-outlined text-xl">favorite</span>
+</button>
+</div>
+<div class="p-4 flex flex-col gap-3">
+<div>
+<h4 class="text-slate-900 dark:text-white font-bold text-lg leading-tight mb-1 truncate">Morning Brew Reserve</h4>
+<div class="flex items-baseline gap-2">
+<span class="text-primary font-extrabold text-xl">$12.50</span>
+<span class="text-gray-400 text-sm line-through">$22.99</span>
+</div>
+</div>
+<div class="space-y-1.5">
+<div class="flex justify-between text-xs font-medium">
+<span class="text-gray-500 dark:text-gray-400">Available: 34</span>
+<span class="text-primary">82% Sold</span>
+</div>
+<div class="w-full bg-gray-200 dark:bg-gray-700 rounded-full h-2 overflow-hidden">
+<div class="bg-primary h-2 rounded-full" style="width: 82%"></div>
+</div>
+</div>
+<button class="w-full mt-2 bg-primary hover:bg-red-700 text-white font-bold py-2.5 rounded-lg transition-colors flex items-center justify-center gap-2">
+                            Buy Now
+                        </button>
+</div>
+</div>
+</div>
+</div>
+</main>
+<!-- Footer -->
+<footer class="bg-white dark:bg-card-dark border-t border-gray-100 dark:border-gray-800">
+<div class="max-w-[1280px] mx-auto py-12 px-4 sm:px-6 lg:px-8">
+<div class="grid grid-cols-1 md:grid-cols-4 gap-8">
+<div class="col-span-1 md:col-span-1">
+<div class="flex items-center gap-2 mb-4">
+<div class="size-8 bg-primary rounded-lg flex items-center justify-center text-white">
+<span class="material-symbols-outlined">bolt</span>
+</div>
+<h2 class="text-xl font-extrabold tracking-tight text-slate-900 dark:text-white">FlashDeal</h2>
+</div>
+<p class="text-gray-500 dark:text-gray-400 text-sm">
+                        The ultimate destination for lightning-fast deals on tech, fashion, and home goods. Don't blink or you'll miss it.
+                    </p>
+</div>
+<div>
+<h4 class="text-sm font-bold text-slate-900 dark:text-white uppercase tracking-wider mb-4">Shop</h4>
+<ul class="space-y-3">
+<li><a class="text-sm text-gray-500 dark:text-gray-400 hover:text-primary transition-colors" href="#">All Deals</a></li>
+<li><a class="text-sm text-gray-500 dark:text-gray-400 hover:text-primary transition-colors" href="#">Electronics</a></li>
+<li><a class="text-sm text-gray-500 dark:text-gray-400 hover:text-primary transition-colors" href="#">Fashion</a></li>
+<li><a class="text-sm text-gray-500 dark:text-gray-400 hover:text-primary transition-colors" href="#">Home &amp; Living</a></li>
+</ul>
+</div>
+<div>
+<h4 class="text-sm font-bold text-slate-900 dark:text-white uppercase tracking-wider mb-4">Support</h4>
+<ul class="space-y-3">
+<li><a class="text-sm text-gray-500 dark:text-gray-400 hover:text-primary transition-colors" href="#">Contact Us</a></li>
+<li><a class="text-sm text-gray-500 dark:text-gray-400 hover:text-primary transition-colors" href="#">FAQ</a></li>
+<li><a class="text-sm text-gray-500 dark:text-gray-400 hover:text-primary transition-colors" href="#">Shipping &amp; Returns</a></li>
+<li><a class="text-sm text-gray-500 dark:text-gray-400 hover:text-primary transition-colors" href="#">Terms of Service</a></li>
+</ul>
+</div>
+<div>
+<h4 class="text-sm font-bold text-slate-900 dark:text-white uppercase tracking-wider mb-4">Stay in the loop</h4>
+<p class="text-sm text-gray-500 dark:text-gray-400 mb-4">Get notified about the next big flash sale.</p>
+<form class="flex gap-2">
+<input class="flex-1 min-w-0 px-4 py-2 text-sm text-gray-900 bg-gray-50 dark:bg-gray-800 border border-gray-200 dark:border-gray-700 rounded-lg focus:ring-2 focus:ring-primary focus:border-primary focus:outline-none" placeholder="Enter your email" type="email"/>
+<button class="px-4 py-2 text-sm font-bold text-white bg-primary rounded-lg hover:bg-red-700 focus:ring-2 focus:ring-offset-2 focus:ring-primary focus:outline-none transition-colors" type="button">
+                            Subscribe
+                        </button>
+</form>
+</div>
+</div>
+<div class="mt-12 pt-8 border-t border-gray-100 dark:border-gray-800 flex flex-col md:flex-row justify-between items-center gap-4">
+<p class="text-sm text-gray-400">© 2024 FlashDeal Inc. All rights reserved.</p>
+<div class="flex gap-4">
+<a class="text-gray-400 hover:text-primary" href="#"><span class="material-symbols-outlined">public</span></a>
+<a class="text-gray-400 hover:text-primary" href="#"><span class="material-symbols-outlined">chat</span></a>
+</div>
+</div>
+</div>
+</footer>
+</body></html>
